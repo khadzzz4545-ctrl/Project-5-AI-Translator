@@ -1,0 +1,24 @@
+============================================================
+Date: 19-07-2026 09:30 AM
+Target Language: Urdu
+Translation Style: Normal Translation
+
+Original Text:
+The quick brown fox jumps over the lazy dog
+
+Translation:
+تیز بھورا لومڑ سست کتے کے اوپر سے چھلانگ لگاتا ہے۔
+============================================================
+
+============================================================
+Date: 19-07-2026 09:48 AM
+Language: Spanish
+Style: Casual
+
+Original Text:
+The quick brown fox jumps over the lazy dog
+
+Translation:
+El rápido zorro marrón salta sobre el perro perezoso.
+============================================================
+
